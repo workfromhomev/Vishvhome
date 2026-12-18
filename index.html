@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vishv Work From Home</title>
+
+<!-- META PIXEL CODE -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window,document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+
+fbq('init', '1477372127277517');
+fbq('track', 'PageView');
+</script>
+
+<noscript>
+<img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1477372127277517&ev=PageView&noscript=1"/>
+</noscript>
+<!-- END META PIXEL CODE -->
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:Arial,Helvetica,sans-serif;
+background:linear-gradient(180deg,#f5f8ff,#ffffff);
+color:#17233b;
+padding:18px 12px;
+}
+
+.container{
+max-width:650px;
+margin:auto;
+background:#fff;
+border-radius:22px;
+padding:22px 16px;
+box-shadow:0 5px 30px rgba(0,0,0,.09);
+text-align:center;
+border:1px solid #e5eaf3;
+}
+
+.top-label{
+display:inline-block;
+background:#e9f0ff;
+color:#164a91;
+font-size:14px;
+font-weight:bold;
+padding:9px 16px;
+border-radius:30px;
+margin-bottom:24px;
+}
+
+.logo{
+margin:0 auto 20px;
+width:115px;
+height:105px;
+display:flex;
+align-items:center;
+justify-content:center;
+flex-direction:column;
+color:#163e72;
+}
+
+.logo .book{
+font-size:53px;
+}
+
+.logo strong{
+font-size:17px;
+line-height:1.1;
+}
+
+h1{
+font-size:clamp(28px,6vw,39px);
+font-weight:900;
+color:#172b42;
+margin-bottom:10px;
+}
+
+.brand{
+font-size:clamp(20px,5vw,27px);
+font-weight:900;
+color:#218252;
+margin-bottom:17px;
+}
+
+.subtitle{
+font-size:18px;
+line-height:1.5;
+color:#475569;
+margin-bottom:23px;
+}
+
+.subtitle strong{
+color:#174c9a;
+}
+
+.earning-box{
+background:linear-gradient(135deg,#fff5bb,#fff9dc);
+border:2px solid #254c94;
+border-radius:23px;
+padding:19px 12px;
+margin-bottom:20px;
+}
+
+.earning-box h2{
+font-size:22px;
+color:#17468c;
+margin-bottom:9px;
+}
+
+.earning-box p{
+font-size:16px;
+font-weight:bold;
+line-height:1.5;
+}
+
+.earning-box small{
+display:block;
+margin-top:9px;
+font-size:12px;
+color:#555;
+}
+
+.join-green{
+display:flex;
+align-items:center;
+justify-content:center;
+gap:10px;
+background:linear-gradient(90deg,#087a35,#16a34a);
+color:white;
+text-decoration:none;
+padding:19px 10px;
+border-radius:50px;
+font-size:18px;
+font-weight:900;
+margin:20px 0;
+box-shadow:0 5px 15px rgba(22,163,74,.25);
+}
+
+.join-green:active,
+.join-blue:active{
+transform:scale(.98);
+}
+
+.details-grid{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:12px;
+margin:24px 0;
+text-align:left;
+}
+
+.detail-box{
+background:#f8fafc;
+border:1px solid #e2e8f0;
+border-radius:15px;
+padding:14px 10px;
+}
+
+.detail-box h3{
+font-size:16px;
+margin-bottom:14px;
+color:#172b42;
+padding-bottom:10px;
+border-bottom:1px dashed #cbd5e1;
+}
+
+.detail-box p{
+font-size:14px;
+line-height:1.5;
+margin-bottom:11px;
+font-weight:600;
+color:#334155;
+}
+
+.green-check{
+color:#16a34a;
+font-weight:bold;
+}
+
+.gold-star{
+color:#d68b16;
+}
+
+.limited{
+background:#eef4ff;
+border:1px dashed #9ab5e5;
+border-radius:15px;
+padding:15px 8px;
+font-size:18px;
+font-weight:bold;
+color:#17468c;
+margin:20px 0;
+}
+
+.join-blue{
+display:flex;
+align-items:center;
+justify-content:center;
+background:linear-gradient(90deg,#102eae,#2455df);
+color:white;
+text-decoration:none;
+padding:21px 10px;
+border-radius:18px;
+font-size:19px;
+font-weight:900;
+box-shadow:0 5px 16px rgba(37,80,200,.25);
+}
+
+.note{
+font-size:12px;
+color:#64748b;
+line-height:1.6;
+margin-top:17px;
+}
+
+.footer{
+margin-top:22px;
+padding-top:15px;
+border-top:1px solid #e2e8f0;
+font-size:13px;
+color:#64748b;
+}
+
+@media(max-width:380px){
+.details-grid{
+gap:7px;
+}
+.detail-box{
+padding:11px 7px;
+}
+.detail-box h3{
+font-size:14px;
+}
+.detail-box p{
+font-size:12px;
+}
+.join-green,.join-blue{
+font-size:16px;
+}
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="top-label">
+SIMPLE WORK · PROJECT DETAILS
+</div>
+
+<div class="logo">
+<div class="book">📚</div>
+<strong>VISHV<br>WORK FROM HOME</strong>
+</div>
+
+<h1>Work From Home Job ✍️</h1>
+
+<div class="brand">
+VISHV WORK FROM HOME
+</div>
+
+<p class="subtitle">
+Start your <strong>Work-From-Home</strong>
+journey with us! 🏡
+</p>
+
+<div class="earning-box">
+<h2>Writing & Content Projects</h2>
+<p>
+Simple Writing & Handwriting Projects
+| Work From Home
+</p>
+<small>
+Project availability and earnings depend on assigned work and applicable terms.
+</small>
+</div>
+
+<a href="https://t.me/+A9uMlc1Qm6kwNTk1"
+class="join-green telegram-join">
+📢 Join Our Telegram Channel Today
+</a>
+
+<div class="details-grid">
+
+<div class="detail-box">
+<h3>📋 Work Details</h3>
+
+<p><span class="green-check">✓</span> Writing & Content Work</p>
+<p><span class="green-check">✓</span> Handwriting Projects</p>
+<p><span class="green-check">✓</span> Work From Home</p>
+<p><span class="green-check">✓</span> Flexible Work</p>
+<p><span class="green-check">✓</span> Project Information</p>
+</div>
+
+<div class="detail-box">
+<h3>⭐ Why Choose Us?</h3>
+
+<p><span class="gold-star">★</span> Project Information</p>
+<p><span class="gold-star">★</span> No Experience Required*</p>
+<p><span class="gold-star">★</span> Freshers Can Apply</p>
+<p><span class="gold-star">★</span> Simple Work Process</p>
+<p><span class="gold-star">★</span> Work From Home</p>
+</div>
+
+</div>
+
+<div class="limited">
+📌 Check Available Projects & Apply Today
+</div>
+
+<a href="https://t.me/+A9uMlc1Qm6kwNTk1"
+class="join-blue telegram-join">
+JOIN TELEGRAM & GET DETAILS
+</a>
+
+<p class="note">
+NOTE: This is a handwriting and content-based
+work opportunity. Project availability, eligibility
+and payment terms should be checked before applying.
+</p>
+
+<div class="footer">
+🔒 Vishva Work From Home · Project Information
+</div>
+
+</div>
+
+<!-- META PIXEL EVENTS -->
+<script>
+
+document.querySelectorAll('.telegram-join').forEach(function(button){
+
+button.addEventListener('click',function(){
+
+if(typeof fbq === 'function'){
+
+// Lead Event
+fbq('track','Lead');
+
+// Subscribe Event
+fbq('track','Subscribe');
+
+}
+
+});
+
+});
+
+// AUTOMATIC TELEGRAM REDIRECT AFTER 7 SECONDS
+setTimeout(function(){
+
+window.location.href =
+"https://t.me/+A9uMlc1Qm6kwNTk1";
+
+},7000);
+
+</script>
+
+</body>
+</html>
